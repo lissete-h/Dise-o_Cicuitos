@@ -114,6 +114,6 @@ Se desea mostrar el número decimal **4** en un display de 7 segmentos de **áno
 | **Estado visual** | Apagado | Encendido | Encendido | Apagado | Apagado | Encendido | Encendido |
 | **Nivel lógico (74LS47)** | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
 
-[REGRESAR A UNIDAD 2](UNIDAD2.md) | [REGRESAR AL INICIO](README.md)
+[REGRESAR A UNIDAD 2](UNIDAD2.md) 
 
 ---
