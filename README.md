@@ -23,3 +23,6 @@
 > Este repositorio contiene la documentación técnica, resúmenes, apuntes y recursos clave correspondientes a la **Unidad 1** del curso de **DISEÑO DE CIRCUITOS**. El objetivo es consolidar los conceptos teóricos y prácticos de manera estructurada para facilitar el aprendizaje y la consulta continua.
 
 ---
+
+### 🎯 Declaración de IA
+> Para la elaboración de este repositorio se utilizo gemini para mejorara la redacción y para el plantamiento de los ejercicios. 
