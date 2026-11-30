@@ -29,7 +29,8 @@ Implementar la función booleana F(A, B, C) = suma de minitérminos (1, 2, 4, 7)
    * I1 = C negada (usando una compuerta NOT)
    * I2 = C negada
    * I3 = C
-
+     
+[REGRESAR](UNIDAD2.md)
 ---
 
 ## 2. Demultiplexores (DEMUX)
@@ -48,6 +49,7 @@ Un demultiplexor 1 a 4 recibe una señal de reloj (D = 1) en su entrada principa
    * Y3 = D AND S1 AND S0 = 1 AND 1 AND 0 = 0
 3. **Resultado:** Únicamente la salida **Y2** transmite el valor 1; las salidas Y0, Y1 y Y3 se mantienen en 0.
 
+[REGRESAR](UNIDAD2.md)
 ---
 
 ## 3. Codificadores
@@ -66,6 +68,7 @@ En un sistema de atención con un codificador de prioridad 8 a 3 activo en nivel
    * A0 negada = 0
 4. **Resultado:** La salida entregada por el circuito es **010**.
 
+[REGRESAR](UNIDAD2.md)
 ---
 
 ## 4. Decodificadores
@@ -80,6 +83,7 @@ Un decodificador 3 a 8 con salidas activas en nivel alto recibe la combinación 
    Salida = (1 x 4) + (1 x 2) + (0 x 1) = 4 + 2 + 0 = 6
 2. **Resultado:** Se activa únicamente la salida **Y6 = 1**, definida por la expresión Y6 = A2 AND A1 AND (A0 negada).
 
+[REGRESAR](UNIDAD2.md)
 ---
 
 ## 5. Display de 7 Segmentos y Decodificador BCD
@@ -100,3 +104,5 @@ Se desea mostrar el número decimal **4** en un display de 7 segmentos de **áno
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Estado visual** | Apagado | Encendido | Encendido | Apagado | Apagado | Encendido | Encendido |
 | **Nivel lógico (74LS47)** | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
+
+[REGRESAR](UNIDAD2.md)
