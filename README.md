@@ -13,7 +13,7 @@
 | Unidad Académica | Enlace a Contenidos |
 | :--- | :--- |
 | 💡 **Unidad 1:  Análisis de lógica combinacional con diseño clásico** | [Ver Contenidos](UNIDAD1.md) |
-| 🖊️ **Unidad 2:** | [Ver Contenidos](UNIDAD2.md) |
+| 🖊️ **Unidad 2:  Análisis de la lógica secuencial** | [Ver Contenidos](UNIDAD2.md) |
 | 🚀 **Unidad 3:** | [Ver Contenidos](UNIDAD3.md) |
 </div>
 
