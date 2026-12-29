@@ -29,7 +29,7 @@
 - [2. Teoremas: Tabla de Consulta](UNIDADs2.md#2-teoremas)
 - [3. Demostración de la Propiedad Distributiva Adicional](UNIDADs2.md#3-propiedad-distributiva-adicional)
 - [4. Leyes de De Morgan](UNIDADs2.md#4-leyes-de-de-morgan)
-  - [Ejemplo resuelto de aplicación](UNIDADs2.md#ejemplo-resuelto-de-aplicacion)
+  - [Ejemplo resuelto de aplicación](UNIDADs2.md#ejemplo-resuelto-de-aplicación)
 - [5. Minitérminos y Maxitérminos](UNIDADs2.md#5-minitérminos-y-maxitérminos)
 - [6. Formas Canónicas: SOP y POS](UNIDADs2.md#6-formas-canónicas-sop-y-pos)
 
