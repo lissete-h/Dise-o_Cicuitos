@@ -1,26 +1,26 @@
-[REGRESAR AL INDICE](UNIDAD2.md)
+[REGRESAR AL ÍNDICE](UNIDAD2.md)
 
-# Semana 7: Latches y Senal de Reloj (Logica Secuencial)
+# Semana 7: Latches y Señal de Reloj (Lógica Secuencial)
 
 ---
 
-## 1. Definicion de conceptos
+## 1. Definición de conceptos
 
-### Fundamentos de logica secuencial
+### Fundamentos de lógica secuencial
 - **Circuito combinacional:** su salida depende solo de las entradas actuales; no guarda historial.
 - **Circuito secuencial:** su salida depende de las entradas actuales y del estado guardado en memoria.
-- **Realimentacion:** conexión donde la salida vuelve a la entrada para mantener un valor logico.
-- **Biestable (lazo par):** lazo cerrado con un numero par de inversores (por ejemplo, 2). El valor regresa igual, por lo que tiene dos estados estables (`Q = 0` y `Q = 1`) y almacena **1 bit**.
-- **Oscilador (lazo impar):** lazo cerrado con un numero impar de inversores (por ejemplo, 3). El valor regresa invertido, contradice el estado anterior y no se estabiliza.
+- **Realimentación:** conexión donde la salida vuelve a la entrada para mantener un valor lógico.
+- **Biestable (lazo par):** lazo cerrado con un número par de inversores (por ejemplo, 2). El valor regresa igual, por lo que tiene dos estados estables (`Q = 0` y `Q = 1`) y almacena **1 bit**.
+- **Oscilador (lazo impar):** lazo cerrado con un número impar de inversores (por ejemplo, 3). El valor regresa invertido, contradice el estado anterior y no se estabiliza.
 
 | Tipo de lazo | Cantidad de inversores | Comportamiento | Uso principal |
 | :--- | :--- | :--- | :--- |
 | Biestable | Par (ej. 2) | El valor regresa igual y se sostiene | Guardar 1 bit |
-| Oscilador | Impar (ej. 3) | El valor regresa invertido y cambia sin parar | Generar oscilacion |
+| Oscilador | Impar (ej. 3) | El valor regresa invertido y cambia sin parar | Generar oscilación |
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-7-latches-y-senal-de-reloj-logica-secuencial)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-7-latches-y-señal-de-reloj-lógica-secuencial)
 
-### Latches basicos y habilitados
+### Latches básicos y habilitados
 - **Latch SR con compuertas NOR:** entradas activas en **1**. `S = 1, R = 1` es prohibido porque fuerza `Q = Q' = 0` (pierden complementariedad) y al soltar ambas a la vez puede ocurrir una carrera con resultado impredecible. Regla: `S * R = 0`.
 - **Latch S'R' con compuertas NAND:** entradas activas en **0** y reposo en `S' = 1, R' = 1`. `S' = 0, R' = 0` es prohibido porque fuerza `Q = Q' = 1`.
 - **Latch D:** combina una etapa de control y un latch `S'R'` (4 compuertas NAND, implementable con un `74LS00`) para eliminar el estado prohibido. Cuando `EN = 1` es transparente y copia `D`; cuando `EN = 0` retiene el bit guardado.
@@ -31,27 +31,27 @@
 | S'R' | NAND | `S' = 1, R' = 1` | `S' = 0, R' = 1` | `S' = 1, R' = 0` | `S' = 0, R' = 0` (`Q = Q' = 1`) |
 | D | 4 NAND (`74LS00`) | `EN = 0, D = X` | `EN = 1, D = 1` | `EN = 1, D = 0` | Ninguno |
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-7-latches-y-senal-de-reloj-logica-secuencial)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-7-latches-y-señal-de-reloj-lógica-secuencial)
 
 ### Señal de reloj y temporización
-- **Señal de reloj:** onda cuadrada periodica que sincroniza cambios o capturas de datos.
-- **Flancos de subida y bajada:** transicion de `0` a `1` (flanco de subida) y de `1` a `0` (flanco de bajada).
+- **Señal de reloj:** onda cuadrada periódica que sincroniza cambios o capturas de datos.
+- **Flancos de subida y bajada:** transición de `0` a `1` (flanco de subida) y de `1` a `0` (flanco de bajada).
 - **Metaestabilidad:** estado inestable que puede ocurrir si no se cumplen `t_su` o `t_h`, haciendo que la salida tarde en estabilizarse o tome un valor incierto.
-- **NE555 astable:** configuracion del temporizador `NE555` que genera una onda cuadrada continua usando `R1`, `R2` y `C`.
+- **NE555 astable:** configuración del temporizador `NE555` que genera una onda cuadrada continua usando `R1`, `R2` y `C`.
 
-| Parametro | Significado | Formula o referencia |
+| Parámetro | Significado | Fórmula o referencia |
 | :--- | :--- | :--- |
 | `T` | Periodo (duración de un ciclo completo) | `T = t_H + t_L` |
 | `f` | Frecuencia (ciclos por segundo) | `f = 1 / T` |
 | `D` | Ciclo de trabajo (porcentaje en alto) | `D = (t_H / T) * 100%` |
 | `t_pd` | Retardo de propagación de entrada a `Q` | Tiempo desde el cambio hasta ver `Q` |
 | `t_su` | Tiempo de establecimiento | `D` estable antes de que `EN` baje |
-| `t_h` | Tiempo de mantenimiento | `D` estable despues de que `EN` baje |
+| `t_h` | Tiempo de mantenimiento | `D` estable después de que `EN` baje |
 | `t_H` (NE555) | Tiempo de salida en alto | `t_H = 0.693 * (R1 + R2) * C` |
 | `t_L` (NE555) | Tiempo de salida en bajo | `t_L = 0.693 * R2 * C` |
 | `f` (NE555) | Frecuencia aproximada del astable | `f = 1.44 / ((R1 + 2 * R2) * C)` |
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-7-latches-y-senal-de-reloj-logica-secuencial)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-7-latches-y-señal-de-reloj-lógica-secuencial)
 
 ---
 
@@ -68,7 +68,7 @@
 
 ---
 
-### Parte A: Solucion paso a paso del latch S'R' (NAND)
+### Parte A: Solución paso a paso del latch S'R' (NAND)
 
 Regla: un `0` en la entrada fuerza `1` en la salida de esa compuerta, y el reposo en memoria es `S' = 1, R' = 1`.
 
@@ -78,10 +78,10 @@ Regla: un `0` en la entrada fuerza `1` en la salida de esa compuerta, y el repos
 - **Intervalo 4 (`S' = 1, R' = 0`):** `R' = 0` activa **Reset**, fijando `Q' = 1`. Ese `1` realimenta a la compuerta superior con `S' = 1`, dando `Q = 0`.
 - **Intervalo 5 (`S' = 1, R' = 1`):** estado de **memoria**. Se conserva el `0` guardado: `Q = 0` y `Q' = 1`.
 - **Intervalo 6 (`S' = 0, R' = 1`):** se activa **Set**. Cambia a `Q = 1` y `Q' = 0`.
-- **Intervalo 7 (`S' = 0, R' = 0`):** estado **prohibido**. Ambas entradas estan en `0`, forzando `Q = 1` y `Q' = 1` al mismo tiempo.
+- **Intervalo 7 (`S' = 0, R' = 0`):** estado **prohibido**. Ambas entradas están en `0`, forzando `Q = 1` y `Q' = 1` al mismo tiempo.
 - **Intervalo 8 (`S' = 1, R' = 0`):** `S'` regresa a `1`, pero `R'` sigue en `0`. Como no se sueltan ambas entradas a la vez, se aplica **Reset**: `Q = 0` y `Q' = 1`.
 
-| Intervalo | `S'` | `R'` | `Q` | `Q'` | Accion |
+| Intervalo | `S'` | `R'` | `Q` | `Q'` | Acción |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1 | 1 | 1 | `?` | `?` | Inicio / Memoria |
 | 2 | 0 | 1 | `1` | `0` | Set |
@@ -94,11 +94,11 @@ Regla: un `0` en la entrada fuerza `1` en la salida de esa compuerta, y el repos
 
 Nota: si en el intervalo 8 se hubieran soltado ambas entradas a la vez (`S' = 1, R' = 1` tras el estado prohibido), el resultado quedaria indefinido.
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-7-latches-y-senal-de-reloj-logica-secuencial)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-7-latches-y-señal-de-reloj-lógica-secuencial)
 
 ---
 
-### Parte B: Solucion paso a paso del reloj NE555 astable
+### Parte B: Solución paso a paso del reloj NE555 astable
 
 #### Paso 1: Convertir valores a unidades base
 
@@ -108,9 +108,9 @@ Nota: si en el intervalo 8 se hubieran soltado ambas entradas a la vez (`S' = 1,
 | `R2` | `68 kOhm` | `68,000 Ohm` |
 | `C` | `10 uF` | `0.00001 F` (`1e-5 F`) |
 
-#### Paso 2: Resolver cada parametro
+#### Paso 2: Resolver cada parámetro
 
-| Magnitud | Formula | Sustitucion | Resultado |
+| Magnitud | Fórmula | Sustitución | Resultado |
 | :--- | :--- | :--- | :--- |
 | Tiempo en alto (`t_H`) | `0.693 * (R1 + R2) * C` | `0.693 * (10,000 + 68,000) * 0.00001` | `0.54054 s` (`~0.541 s`) |
 | Tiempo en bajo (`t_L`) | `0.693 * R2 * C` | `0.693 * 68,000 * 0.00001` | `0.47124 s` (`~0.471 s`) |
@@ -124,4 +124,4 @@ Verificación:
 
 Respuesta: `t_H = 0.541 s`, `t_L = 0.471 s`, `T = 1.012 s`, `f = 0.99 Hz` y `D = 53%` (un LED parpadea aproximadamente una vez por segundo).
 
-[REGRESAR AL INDICE](UNIDAD2.md)
+[REGRESAR AL ÍNDICE](UNIDAD2.md)
