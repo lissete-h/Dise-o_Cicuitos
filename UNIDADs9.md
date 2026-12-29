@@ -1,26 +1,26 @@
-[REGRESAR AL INDICE](UNIDAD2.md)
+[REGRESAR AL ÍNDICE](UNIDAD2.md)
 
-# Semana 9: Analisis y diseno de circuitos secuenciales sincronos: Maquinas de estados finitos (Moore y Mealy)
+# Semana 9: Análisis y diseño de circuitos secuenciales síncronos: Máquinas de estados finitos (Moore y Mealy)
 
 ---
 
-## 1. Definicion de conceptos
+## 1. Definición de conceptos
 
-### Fundamentos de circuitos secuenciales sincronos
-- **Circuito secuencial síncrono:** sistema digital cuyo cambio de estado y evaluacion de memoria estan gobernados por una señal de reloj (`CLK`), reduciendo carreras y problemas de temporizacion respecto a los circuitos asíncronos.
-- **Maquina de estados finitos (FSM):** modelo matematico y circuital compuesto por un conjunto finito de estados, entradas, salidas, una función de transición de estado y una función de salida.
-- **Estado:** condicion interna resumida de la historia relevante del sistema en un instante dado, almacenada en flip-flops.
+### Fundamentos de circuitos secuenciales síncronos
+- **Circuito secuencial síncrono:** sistema digital cuyo cambio de estado y evaluación de memoria están gobernados por una señal de reloj (`CLK`), reduciendo carreras y problemas de temporización respecto a los circuitos asíncronos.
+- **Máquina de estados finitos (FSM):** modelo matemático y circuital compuesto por un conjunto finito de estados, entradas, salidas, una función de transición de estado y una función de salida.
+- **Estado:** condición interna resumida de la historia relevante del sistema en un instante dado, almacenada en flip-flops.
 - **Transición de estado:** cambio de un estado actual `S(t)` a un estado siguiente `S(t+1)` en un flanco activo de reloj, determinado por `S(t)` y las entradas actuales `X(t)`.
 - **Estado inicial (reset):** estado de partida conocido al encender o reiniciar el circuito (por lo general mediante entradas asíncronas).
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-9-analisis-y-diseno-de-circuitos-secuenciales-sincronos-maquinas-de-estados-finitos-modelos-de-moore-y-de-mealy)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-9-análisis-y-diseño-de-circuitos-secuenciales-síncronos-máquinas-de-estados-finitos-modelos-de-moore-y-de-mealy)
 
-### Modelos de FSM y representacion
-- **Modelo de Moore:** maquina de estados finitos en la que las salidas dependen **exclusivamente** del estado actual (`Y = g(S)`).
-- **Modelo de Mealy:** maquina de estados finitos en la que las salidas dependen del estado actual **y** de las entradas presentes (`Y = h(S, X)`).
-- **Diagrama de estados:** representacion grafica donde los nodos son estados y las aristas dirigidas muestran las transiciones (y salidas asociadas).
-- **Tabla de estados:** representacion tabular de las funciones de proximo estado y salida para cada combinacion de estado y entrada.
-- **Asignacion o codificacion de estados:** mapeo de cada estado simbolico a una combinacion binaria (por ejemplo, `00`, `01`, `10`) para implementarlo con flip-flops.
+### Modelos de FSM y representación
+- **Modelo de Moore:** máquina de estados finitos en la que las salidas dependen **exclusivamente** del estado actual (`Y = g(S)`).
+- **Modelo de Mealy:** máquina de estados finitos en la que las salidas dependen del estado actual **y** de las entradas presentes (`Y = h(S, X)`).
+- **Diagrama de estados:** representación gráfica donde los nodos son estados y las aristas dirigidas muestran las transiciones (y salidas asociadas).
+- **Tabla de estados:** representación tabular de las funciones de próximo estado y salida para cada combinación de estado y entrada.
+- **Asignación o codificación de estados:** mapeo de cada estado simbólico a una combinación binaria (por ejemplo, `00`, `01`, `10`) para implementarlo con flip-flops.
 - **Ecuaciones de excitación y salida:** expresiones booleanas simplificadas (por ejemplo, con mapas de Karnaugh) para las entradas de los flip-flops (`D`, `JK`, `T`) y para las salidas del circuito.
 
 | Característica | Modelo de Moore | Modelo de Mealy |
@@ -28,18 +28,18 @@
 | Dependencia de la salida | Solo del estado actual (`S`) | Del estado actual (`S`) y la entrada (`X`) |
 | Etiqueta en el diagrama | Salida dentro del nodo del estado | Salida sobre la transición (`X / Y`) |
 | Respuesta a cambios en `X` | Tras el flanco de reloj (al cambiar de estado) | Puede reflejarse en el mismo ciclo (sensible a glitches) |
-| Cantidad de estados tipica | Suele requerir igual o mas estados | Suele requerir igual o menos estados |
+| Cantidad de estados típica | Suele requerir igual o más estados | Suele requerir igual o menos estados |
 
-[REGRESAR AL INDICE](UNIDAD2.md#semana-9-analisis-y-diseno-de-circuitos-secuenciales-sincronos-maquinas-de-estados-finitos-modelos-de-moore-y-de-mealy)
+[REGRESAR AL ÍNDICE](UNIDAD2.md#semana-9-análisis-y-diseño-de-circuitos-secuenciales-síncronos-máquinas-de-estados-finitos-modelos-de-moore-y-de-mealy)
 
-### Metodologia de diseno sincrono
-1. **Especificacion:** definir entradas, salidas y secuencia o condicion deseada.
-2. **Diagrama y tabla de estados:** construir el grafo y la tabla simbolica (y reducir estados equivalentes si aplica).
-3. **Codificacion de estados:** asignar vectores binarios a cada estado.
-4. **Seleccion de flip-flops y excitación:** usar las tablas de excitación (`D`, `JK`, `T`) para obtener el proximo estado de cada flip-flop.
-5. **Sintesis combinacional:** derivar ecuaciones minimas de excitación y salida e implementar con compuertas y flip-flops.
+### Metodología de diseño síncrono
+1. **Especificación:** definir entradas, salidas y secuencia o condición deseada.
+2. **Diagrama y tabla de estados:** construir el grafo y la tabla simbólica (y reducir estados equivalentes si aplica).
+3. **Codificación de estados:** asignar vectores binarios a cada estado.
+4. **Selección de flip-flops y excitación:** usar las tablas de excitación (`D`, `JK`, `T`) para obtener el próximo estado de cada flip-flop.
+5. **Síntesis combinacional:** derivar ecuaciones mínimas de excitación y salida e implementar con compuertas y flip-flops.
 
-[REGRESAR AL INDICE](UNIDAD2.md)
+[REGRESAR AL ÍNDICE](UNIDAD2.md)
 
 ---
 
@@ -106,4 +106,4 @@ Partiendo de S0 con la entrada `101011`:
 
 La secuencia `101` se detecta en los flancos 3 y 5, y la segunda detección reutiliza el `1` de la primera.
 
-[REGRESAR AL INDICE](UNIDAD2.md)
+[REGRESAR AL ÍNDICE](UNIDAD2.md)
