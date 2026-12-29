@@ -61,3 +61,31 @@ Ocurre cuando el resultado de la suma/resta excede la capacidad de representaci�
   
   $$\text{Overflow } (V) = C_3 \oplus C_4$$
 
+---
+
+## 5. Ejercicios resueltos
+
+### Ejercicio 1: Suma de 4 bits con signo (`0110 + 0101`)
+
+| Etapa | A | B | Cin | S | Cout |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 0 | 0 | 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 0 | 1 | 0 |
+| 2 | 1 | 1 | 0 | 0 | 1 |
+| 3 | 0 | 0 | 1 | 1 | 0 |
+
+El resultado es `1011`. Como `V = C3 ⊕ C4 = 1 ⊕ 0 = 1`, hay **overflow**: 6 + 5 = 11 no cabe en el rango de -8 a 7.
+
+### Ejercicio 2: Resta `7 - 3`
+Con `M = 1`, `B = 0011` se invierte a `1100` y `Cin = 1`.
+
+| Etapa | A | B invertido | Cin | S | Cout |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 0 | 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 0 | 1 | 0 | 1 |
+| 2 | 1 | 1 | 1 | 1 | 1 |
+| 3 | 0 | 1 | 1 | 0 | 1 |
+
+El resultado es `0100` (4). Como `V = 1 ⊕ 1 = 0`, no hay overflow.
+
+[REGRESAR](UNIDAD1.md)
