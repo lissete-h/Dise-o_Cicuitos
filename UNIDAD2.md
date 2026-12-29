@@ -16,11 +16,11 @@
 - [5. Display de 7 Segmentos y Decodificador BCD](UNIDADs5.md#5-Display-de-7-segmentos-y-decodificador)
 
 ### Semana 7: Latches y señal de reloj (Lógica secuencial).
-- [1. Definición de conceptos](UNIDADs7.md#1-definición-de-conceptos)
-  - [Fundamentos de lógica secuencial](UNIDADs7.md#fundamentos-de-lógica-secuencial)
-  - [Latches básicos y habilitados](UNIDADs7.md#latches-básicos-y-habilitados)
-  - [Señal de reloj y temporización (NE555)](UNIDADs7.md#señal-de-reloj-y-temporización)
-- [2. Ejercicio elaborado paso a paso](UNIDADs7.md#2-ejercicio-elaborado-paso-a-paso)
+- [1. Definición de conceptos](UNIDADs6.md#1-definición-de-conceptos)
+  - [Fundamentos de lógica secuencial](UNIDADs6.md#fundamentos-de-lógica-secuencial)
+  - [Latches básicos y habilitados](UNIDADs6.md#latches-básicos-y-habilitados)
+  - [Señal de reloj y temporización (NE555)](UNIDADs6.md#señal-de-reloj-y-temporización)
+- [2. Ejercicio elaborado paso a paso](UNIDADs6.md#2-ejercicio-elaborado-paso-a-paso)
 
 ### Semana 8: Flip-flops disparados por flanco: D, JK y T. Entradas asíncronas. Tablas característica y de excitación.
 - [1. Definición de conceptos](UNIDADs8.md#1-definición-de-conceptos)
