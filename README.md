@@ -25,4 +25,4 @@
 ---
 
 ### 🎯 Declaración de IA
-> Para la elaboración de este repositorio se utilizo gemini para mejorara la redacción y para el plantamiento de los ejercicios. 
+> Se empleó un modelo de lenguaje generativo (Gemini) como apoyo para el formato Markdown, la organización estructural de las secciones y tablas, y la investigación conceptual complementaria del documento
