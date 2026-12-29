@@ -1,10 +1,5 @@
 # Flip-flops disparados por flanco: D, JK y T
 
-**Estudiante:** Evelyn Lissette Aguinsaca Ineguez  
-**Institucion:** Universidad Nacional de Loja  
-**Carrera:** Ingenieria en Computacion  
-**Asignatura:** Diseno de Circuitos — Unidad 2: Analisis de la logica secuencial  
-
 ---
 
 ## 1. Definicion de conceptos
