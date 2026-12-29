@@ -1,4 +1,4 @@
-# 🔢 Algebra de Boole y Formas Canónicas (SEMANA 2) 
+# 🔢 Álgebra de Boole y Formas Canónicas (SEMANA 2) 
 
 ## 1. Postulados de Huntington
 Se define un conjunto {0, 1} con tres operaciones fundamentales: + (OR), · (AND) y ' (NOT).
@@ -10,7 +10,7 @@ Se define un conjunto {0, 1} con tres operaciones fundamentales: + (OR), · (AND
 | **Conmutativa** | X + Y = Y + X | XY = YX |
 | **Distributiva** | X(Y + Z) = XY + XZ | X + YZ = (X + Y)(X + Z) |
 
-> **Principio de Dualidad:** Si se intercambia + por · y 0 por 1 (sin complementar las variables), la identidad resultante sigue siendo valida.
+> **Principio de Dualidad:** Si se intercambia + por · y 0 por 1 (sin complementar las variables), la identidad resultante sigue siendo válida.
 
 [REGRESAR](UNIDAD1.md)
 
@@ -22,9 +22,9 @@ Se define un conjunto {0, 1} con tres operaciones fundamentales: + (OR), · (AND
 | :--- | :--- | :--- |
 | **Elemento nulo** | X + 1 = 1 | X · 0 = 0 |
 | **Idempotencia** | X + X = X | X · X = X |
-| **Involucion** | (X')' = X | — |
-| **Absorcion** | X + XY = X | X(X + Y) = X |
-| **Absorcion del complemento** | X + X'Y = X + Y | X(X' + Y) = XY |
+| **Involución** | (X')' = X | — |
+| **Absorción** | X + XY = X | X(X + Y) = X |
+| **Absorción del complemento** | X + X'Y = X + Y | X(X' + Y) = XY |
 | **Adyacencia** | XY + XY' = X | (X + Y)(X + Y') = X |
 | **Consenso** | XY + X'Z + YZ = XY + X'Z | (X + Y)(X' + Z)(Y + Z) = (X + Y)(X' + Z) |
 
@@ -38,7 +38,7 @@ A + BC = (A + B)(A + C).
 * **Punto de partida:** (A + B)(A + C)
 * = AA + AC + AB + BC *(aplicando distributiva)*
 * = A + AC + AB + BC *(por idempotencia: AA = A)*
-* = A(1 + C + B) + BC *(sacando factor comun A)*
+* = A(1 + C + B) + BC *(sacando factor común A)*
 * = A + BC *(por elemento nulo: 1 + C + B = 1)*
 
 [REGRESAR](UNIDAD1.md)
@@ -46,18 +46,18 @@ A + BC = (A + B)(A + C).
 ---
 
 ## 4. Leyes de De Morgan
-* **Formula basica:** Permiten relacionar las operaciones AND y OR mediante la negacion.
+* **Fórmula basica:** Permiten relacionar las operaciones AND y OR mediante la negación.
 * **Regla mnemotecnia:** "Rompe la barra, cambia el operador".
-* **Generalizacion a n variables:** (A + B + C)' = A'B'C'
+* **Generalización a n variables:** (A + B + C)' = A'B'C'
 
-### Ejemplo resuelto de aplicacion
+### Ejemplo resuelto de aplicación
 Resolver paso a paso la expresion: `(A + B'C)'`
 
 1. **Aplicar De Morgan (romper la barra principal):**  
    `= (A)' · (B'C)'`
 2. **Aplicar De Morgan en el segundo termino (producto):**  
    `= A' · ((B')' + C')`
-3. **Aplicar involucion (`(B')' = B`):**  
+3. **Aplicar involución (`(B')' = B`):**  
    `= A' · (B + C')`
 
 [REGRESAR](UNIDAD1.md)
@@ -133,4 +133,3 @@ Usaremos una tabla de verdad en una expresión algebraica:
   `F = ΠM(0, 3, 5, 6, 7) = (A + B + C) · (A + B' + C') · (A' + B + C') · (A' + B' + C) · (A' + B' + C')`
 
 [REGRESAR](UNIDAD1.md)
-  
