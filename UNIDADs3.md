@@ -101,7 +101,7 @@ Para que las celdas contiguas del mapa representen adyacencia lógica (diferenci
 
 ## 6. Simplificación en POS (Producto de Sumas)
 
-Para obtener la expresión mínima en suma de maxitérminos:
+Para obtener la expresión mínima como producto de sumas:
 
 1. **Agrupar ceros (0):** Se aplican las mismas reglas de agrupación (tamaño 2^k), pero armando grupos con los **0**.
 2. **Lectura invertida:**
@@ -119,5 +119,48 @@ Para determinar cuál expresión es óptima antes de pasar a circuitos lógicos:
 1. Se obtiene la expresión mínima en **SOP** y en **POS**.
 2. Se realiza el conteo total de **literales**, compuertas y Circuitos Integrados (CI) requeridos.
 3. Se selecciona la versión de **menor costo en hardware**.
+
+[REGRESAR](UNIDAD1.md)
+
+---
+
+## 8. Ejercicios resueltos
+
+### Ejercicio 1: Grupos en los bordes
+Simplificar `F(A,B,C,D) = Σm(0,2,5,7,8,10,13,15)`.
+
+| AB \ CD | 00 | 01 | 11 | 10 |
+| :---: | :---: | :---: | :---: | :---: |
+| **00** | 1 | 0 | 0 | 1 |
+| **01** | 0 | 1 | 1 | 0 |
+| **11** | 0 | 1 | 1 | 0 |
+| **10** | 1 | 0 | 0 | 1 |
+
+- Las cuatro esquinas (m0, m2, m8, m10) dan `B'D'`.
+- El grupo central (m5, m7, m13, m15) da `BD`.
+- **Resultado:** `F = B'D' + BD`
+
+### Ejercicio 2: Condiciones indiferentes
+Detectar un dígito BCD mayor o igual a 5: `F = Σm(5,6,7,8,9) + d(10,11,12,13,14,15)`.
+
+| AB \ CD | 00 | 01 | 11 | 10 |
+| :---: | :---: | :---: | :---: | :---: |
+| **00** | 0 | 0 | 0 | 0 |
+| **01** | 0 | 1 | 1 | 1 |
+| **11** | X | X | X | X |
+| **10** | 1 | 1 | X | X |
+
+- **SOP (agrupando unos):** m8 a m15 dan `A`; (m5, m7, m13, m15) dan `BD`; (m6, m7, m14, m15) dan `BC`. `F = A + BD + BC`
+- **POS (agrupando ceros):** (m0, m1, m2, m3) dan `(A + B)`; (m0, m4) dan `(A + C + D)`. `F = (A + B)(A + C + D)`
+
+[REGRESAR](UNIDAD1.md)
+
+---
+
+## 9. Implementación con NAND y NOR
+Usando las funciones del ejercicio 2 y las leyes de De Morgan:
+
+- **Solo NAND (desde SOP):** `F = (A' · (BD)' · (BC)')'`. Se usan dos NAND para `(BD)'` y `(BC)'`, una NAND como inversor para `A'` y una NAND de 3 entradas a la salida.
+- **Solo NOR (desde POS):** `F = ((A + B)' + (A + C + D)')'`. Se usan una NOR de 2 entradas, una de 3 entradas y una NOR de 2 entradas a la salida.
 
 [REGRESAR](UNIDAD1.md)
