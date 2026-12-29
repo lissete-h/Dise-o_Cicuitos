@@ -20,9 +20,9 @@
 ---
 
 ### 🎯 Descripción General
-> Este repositorio contiene la documentación técnica, resúmenes, apuntes y recursos clave correspondientes a la **Unidad 1** del curso de **DISEÑO DE CIRCUITOS**. El objetivo es consolidar los conceptos teóricos y prácticos de manera estructurada para facilitar el aprendizaje y la consulta continua.
+> Este repositorio contiene la documentación técnica, resúmenes, apuntes y recursos clave correspondientes a las Unidades 1 y 2 del curso de DISEÑO DE CIRCUITOS. El objetivo es consolidar los conceptos teóricos y prácticos de manera estructurada para facilitar el aprendizaje y la consulta continua.
 
 ---
 
 ### 🎯 Declaración de IA
-> Se empleó un modelo de lenguaje generativo (Gemini) como apoyo para el formato Markdown, la organización estructural de las secciones y tablas, y la investigación conceptual complementaria del documento
+> Se usó Gemini como apoyo para el formato Markdown, la organización y la investigación conceptual. Se usó Claude (Anthropic) para revisar el repositorio, corregir errores y enlaces.
